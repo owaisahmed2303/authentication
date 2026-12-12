@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Log In</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    }
+
+    body {
+      background-color: #f3f4f6;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      padding: 20px;
+    }
+
+    .login-card {
+      background: #ffffff;
+      width: 100%;
+      max-width: 400px;
+      padding: 32px;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    }
+
+    .login-card h2 {
+      color: #111827;
+      font-size: 24px;
+      font-weight: 600;
+      margin-bottom: 6px;
+      text-align: center;
+    }
+
+    .login-card p.subtitle {
+      color: #6b7280;
+      font-size: 14px;
+      text-align: center;
+      margin-bottom: 24px;
+    }
+
+    .form-group {
+      margin-bottom: 18px;
+    }
+
+    .form-group label {
+      display: block;
+      font-size: 14px;
+      font-weight: 500;
+      color: #374151;
+      margin-bottom: 6px;
+    }
+
+    .form-group input {
+      width: 100%;
+      padding: 10px 12px;
+      font-size: 15px;
+      border: 1px solid #d1d5db;
+      border-radius: 8px;
+      outline: none;
+      transition: border-color 0.2s, box-shadow 0.2s;
+    }
+
+    .form-group input:focus {
+      border-color: #4f46e5;
+      box-shadow: 0 0 0 3px rgba(79, 70, 229, 0.15);
+    }
+
+    #btn-login {
+      width: 100%;
+      padding: 12px;
+      background-color: #1bb500;
+      color: #ffffff;
+      font-size: 15px;
+      font-weight: 600;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      margin-top: 8px;
+      transition: background-color 0.2s;
+    }
+
+    #btn-login:hover {
+      background-color: #3cff00;
+    }
+
+    .divider {
+      display: flex;
+      align-items: center;
+      text-align: center;
+      margin: 18px 0;
+      color: #9ca3af;
+      font-size: 13px;
+    }
+
+    .divider::before,
+    .divider::after {
+      content: "";
+      flex: 1;
+      border-bottom: 1px solid #e5e7eb;
+    }
+
+    .divider span {
+      padding: 0 10px;
+    }
+
+    #btn-google {
+      width: 100%;
+      height: 44px;
+      padding: 0 14px;
+      background-color: #ffffff;
+      color: #1f2937;
+      font-size: 14px;
+      font-weight: 600;
+      border: 1px solid #d1d5db;
+      border-radius: 8px;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      transition: background-color 0.2s, border-color 0.2s;
+    }
+
+    #btn-google:hover {
+      background-color: #f9fafb;
+      border-color: #9ca3af;
+    }
+
+    #btn-google img {
+      width: 48px;
+      height: 48px;
+      object-fit: contain;
+      flex-shrink: 0;
+      display: block;
+    }
+
+    #btn-google span {
+      line-height: 1;
+      white-space: nowrap;
+    }
+
+    .footer-text {
+      text-align: center;
+      margin-top: 20px;
+      font-size: 14px;
+      color: #6b7280;
+    }
+
+    .footer-text a {
+      color: #4f46e5;
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    .footer-text a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="login-card">
+    <h2>Welcome back</h2>
+    <p class="subtitle">Enter your credentials to sign in</p>
+
+    <form>
+      <div class="form-group">
+        <label for="emailInp">Email Address</label>
+        <input type="email" id="emailInp" name="email" placeholder="you@example.com" required>
+      </div>
+
+      <div class="form-group">
+        <label for="passwordInp">Password</label>
+        <input type="password" id="passwordInp" name="password" placeholder="••••••••" required>
+      </div>
+
+      <button type="button" id="btn-login">Log In</button>
+    </form>
+
+    <div class="divider"><span>OR</span></div>
+
+    <button type="button" id="btn-google">
+      <img src="./assets/google_logo.png" alt="Google">
+      <span>Login with Google</span>
+    </button>
+
+    <p class="footer-text">
+      Don't have an account? <a href="./register.html">Create one</a>
+    </p>
+  </div>
+
+  <script src="./login.js" type="module"></script>
+</body>
+</html>
